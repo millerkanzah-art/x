@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://web.resource.org/cc/" version="1.1" viewBox="0 0 720 285">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #036;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <sodipodi:namedview id="base" width="720px" height="285px" bordercolor="#666666" borderopacity="1.0" gridtolerance="10.0" guidetolerance="10.0" inkscape:current-layer="Layer_1" inkscape:cx="363.53833" inkscape:cy="136.68503" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:showpageshadow="false" inkscape:window-height="601" inkscape:window-width="777" inkscape:window-x="89" inkscape:window-y="25" inkscape:zoom="0.68965216" objecttolerance="10.0" pagecolor="#ffffff"/>
+  <polygon id="polygon3" class="cls-1" points="76.8 284.2 0 284.2 0 1.5 158 1.5 158 75.4 76.8 75.4 76.8 121.2 153.3 121.2 153.3 195.1 76.8 195.1 76.8 284.2"/>
+  <path id="path5" class="cls-1" d="M410.3,142.7C410.3,13.2,294.1,1.5,246,1.5h-77.4v282.5h77.4v-73.6c-.1,0-.1-136.1-.1-136.1,47.6,0,88.1,17.6,88.1,68s-40.5,68-88.1,68v73.6c60,0,164.4-11.5,164.4-141.2Z"/>
+  <rect id="rect7" class="cls-1" x="423.6" y=".9" width="76.8" height="283.3"/>
+  <path id="path9" class="cls-1" d="M657.2,209.4c-36.9,0-67.4-30.1-67.4-66.9s30.5-66.9,67.4-66.9,51.2,17.9,62.8,41.5V15.6S686,.3,654.3.3c-70.4,0-146.7,64.7-146.7,142.2s72.7,142.2,146.7,142.2,65.7-15.2,65.7-15.2v-100.6c-13.9,23.9-29.4,40.6-62.8,40.6Z"/>
+</svg>
